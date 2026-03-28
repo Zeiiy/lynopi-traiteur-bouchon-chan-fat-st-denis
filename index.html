@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouchon Chan-Fat - Traiteur Chinois Créole - Saint-Denis, La Réunion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Bouchon Chan-Fat</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#notre-histoire">Notre histoire</a></li>
+                <li><a href="#carte">Carte</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Section d'accueil">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweot9SQ34W7UuxQszZ5fuSqCLG7yqSkwCxwozVo1zkPJq25iX9x_8pOitrvYsLOCpwrJmtzs6P_G4XouvKeVZWmiqMsPj-7zAw-BG7TaMmpBM_n-a8XZE1sjX1FaC8HV0KSD-b5Gpg=w1600-h900-k-no" alt="Photo du restaurant Bouchon Chan-Fat" class="hero-image">
+            <div class="hero-card">
+                <div class="hero-badge">Traiteur Chinois Créole</div>
+                <h1>Bouchon Chan-Fat</h1>
+                <p class="hero-subtitle">Les Camélias - Saint-Denis</p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">Réserver</a>
+                    <a href="#carte" class="btn btn-secondary">Voir la carte</a>
+                </div>
+                <div class="hero-rating" aria-label="Avis clients">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">4.6/5 - 166 avis</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notre Histoire -->
+        <section class="notre-histoire" id="notre-histoire" aria-labelledby="histoire-title">
+            <div class="container">
+                <h2 id="histoire-title">Notre histoire</h2>
+                <div class="histoire-content">
+                    <div class="histoire-card photo-card">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoqEvZxQkcMy0RqEOeCoW-KK17nSrDBkpvY_uzbrQkjqsWBxiM_HV7g7CwLRHAp4INvAe0DGwJEPR80NydoEm8NKM6nA7_ZD-B5ZI-nCdze0yoZr_JBIbXKLXeJsmqNhX_4_aBDg9kxhp1M=w800-h600-k-no" alt="Intérieur du restaurant">
+                    </div>
+                    <div class="histoire-card text-card">
+                        <p>Bienvenue au Bouchon Chan-Fat, un lieu emblématique du quartier des Camélias à Saint-Denis ! Notre traiteur-restaurant incarne à la perfection la richesse culinaire de La Réunion, où les saveurs chinoises rencontrent les traditions créoles dans une harmonie délicieuse et authentique.</p>
+                        <p>Depuis des années, nous régalons nos fidèles clients avec nos spécialités maison : les bouchons (nos dim sum réunionnais à la sauce créole), les mines sautées généreuses, le riz cantonais savoureux, et notre célèbre porc char siu aux épices qui enchantent les papilles. Chaque plat raconte l'histoire d'une fusion culturelle unique, celle qui caractérise notre belle île. Venez découvrir pourquoi Bouchon Chan-Fat est devenu une institution locale incontournable !</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- La Carte -->
+        <section class="carte" id="carte" aria-labelledby="carte-title">
+            <div class="container">
+                <h2 id="carte-title">Notre carte</h2>
+                <div class="carte-tabs" role="tablist">
+                    <button class="carte-tab active" data-tab="entrees" role="tab" aria-selected="true">Entrées</button>
+                    <button class="carte-tab" data-tab="plats" role="tab" aria-selected="false">Plats</button>
+                    <button class="carte-tab" data-tab="desserts" role="tab" aria-selected="false">Desserts</button>
+                </div>
+                <div class="carte-content">
+                    <div class="carte-items active" id="entrees" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Bouchons créoles</h3>
+                            <p>Nos dim sum réunionnais maison, cuits à la vapeur, servis avec sauce soja-créole</p>
+                            <span class="prix">5,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Nems aux crevettes</h3>
+                            <p>Pâte croustillante remplie de crevettes et légumes frais, sauce aigre-douce maison</p>
+                            <span class="prix">4,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Salade chinoise</h3>
+                            <p>Mélange de crudités croustillantes, cacahuètes et sauce sésame</p>
+                            <span class="prix">6,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Soupe wontons</h3>
+                            <p>Bouillon savoureux garni de wontons maison et légumes de saison</p>
+                            <span class="prix">5,00€</span>
+                        </div>
+                    </div>
+                    <div class="carte-items" id="plats" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Riz cantonais</h3>
+                            <p>Riz parfumé mélangé avec œufs, jambon, petits pois et oignons</p>
+                            <span class="prix">8,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Mines sautées</h3>
+                            <p>Nouilles sautées croustillantes avec légumes et sauce spéciale maison</p>
+                            <span class="prix">8,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Porc Char Siu</h3>
+                            <p>Porc mariné aux épices asiatiques, grillé jusqu'à la perfection, servi avec riz</p>
+                            <span class="prix">10,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Poulet aux champignons</h3>
+                            <p>Tendres morceaux de poulet sautés avec champignons noirs et sauce gingembre</p>
+                            <span class="prix">9,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Crevettes à la sauce créole</h3>
+                            <p>Crevettes fraîches sautées avec tomate, oignon et épices créoles</p>
+                            <span class="prix">11,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Plat fusionné du jour</h3>
+                            <p>Spécialité créolo-chinoise changeante, demandez à nos serveurs</p>
+                            <span class="prix">9,50€</span>
+                        </div>
+                    </div>
+                    <div class="carte-items" id="desserts" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Boules coco</h3>
+                            <p>Beignets sucrés à la noix de coco, spécialité réunionnaise</p>
+                            <span class="prix">3,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Litchis en sirop</h3>
+                            <p>Fruits frais en sirop léger, simple et délicat</p>
+                            <span class="prix">4,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Crème de mangue</h3>
+                            <p>Délice tropical à la mangue fraîche et crème légère</p>
+                            <span class="prix">4,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Riz au lait coco</h3>
+                            <p>Riz sucré parfumé à la noix de coco, garni de cacahuètes</p>
+                            <span class="prix">4,00€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie -->
+        <section class="galerie" id="galerie" aria-labelledby="galerie-title">
+            <div class="container">
+                <h2 id="galerie-title">Galerie</h2>
+                <div class="galerie-grid">
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerkwzrCyQw-_NCnkTn1YsAz4_gNPyzB6z3--zm4p3QFA90jESAokRwt1k0_Y7tuAGsJaBPTFu8ysLpwESZ7uAMILHEN04esJBvOAZ_4EDXkl5Ayq9GgURJVs0T0tRZ_kg8zU-Q=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Nos spécialités</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepplW5nZvK2NRggOgB6OQFRIMI-1HYfJiXpd2WLAHdaB_MA6O-MN_rT4CNl225IvfrRkE5ba6noxQODSZ_jYBN_OpO5lfETT8soyEvc0y07ajK3A1-CrBPQy0N5ECFBWiQ1-ocY=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Ambiance généreuse</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepyNTnPcX47wUnL0YMeVSvOzU5UpQrgU7GnQeIciVUl_VyO74Vm60KEY08I7qKr38YGA0r4K-N9zrWpqvQnyDKJrDpN-cTS4A9E9w-DT74nYKjt_a7sEgLw_Sprylyu4ImkYelTQA=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Saveurs authentiques</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepEyqfn9irng8Wa6yzelf63C7Do2ETo_bmTxt95Ot_YRvzjtbgHscAyo5ONC4NRIDuqrWTpaTv27w9k0e_7ERpMmaFdxU4pQXDje10WfdbpYGWJLuFjIF1U7CykJBUuqmkhXxjfQA=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">À chaque visite</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweptBSwpatj4Q4JN7E0hlTKhFhAWCs-pchtAoUyTroiQvnvzFUP_dQRy8vUHw8_IExnjzz6ouA1Er3ciERtvlTYKF5nnY7VFjh7j0SibIAyjHeOqgnTs7-zkAmE66seRww1iNskj=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Fusion réunionnaise</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepJm3TodJU6bVXbF11brnocIi-mOogNJpekKOFkMURoapA2kAA7LOBI4UshCPf15jZD0N9B4u8nrJO3YYhnYjWusEGtNtewoCbwMpA4hzaIxSFHLK4iReuBScz-p4cUBoMhubQ=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Délices gourmands</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horaires -->
+        <section class="horaires" id="horaires" aria-labelledby="horaires-title">
+            <div class="horaires-card">
+                <h2 id="horaires-title">Nos horaires</h2>
+                <svg class="clock-icon" viewBox="0 0 24 24" width="48" height="48">
+                    <circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="6" x2="12" y2="12" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="12" x2="16" y2="16" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <div class="horaires-list">
+                    <div class="horaire-item">
+                        <span class="jour">Lundi</span>
+                        <span class="heures">Fermé</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Mardi - Samedi</span>
+                        <span class="heures">10h30-14h00 · 17h30-20h30</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Dimanche</span>
+                        <span class="heures">10h30-14h00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localisation -->
+        <section class="localisation" id="localisation" aria-labelledby="localisation-title">
+            <div class="container">
+                <h2 id="localisation-title">Nous trouver</h2>
+                <div class="localisation-content">
+                    <div class="map-frame">
+                        <iframe src="https://www.google.com/maps?q=Bouchon+Chan-Fat+10+Rue+Mgr+Mondon+Saint-Denis+97400&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="adresse-stamp">
+                        <p class="stamp-label">ADRESSE</p>
+                        <p class="stamp-address">10 Rue Mgr Mondon</p>
+                        <p class="stamp-city">97400 Saint-Denis, La Réunion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title">Contactez-nous</h2>
+                <form class="contact-form" action="https://formspree.io/f/xpznqwby" method="POST" aria-label="Formulaire de contact">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+                <p class="contact-phone">Appelez-nous: <strong>+262 692 62 66 88</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-stamp">
+                <p><strong>Bouchon Chan-Fat</strong></p>
+                <p>Saint-Denis, La Réunion</p>
+            </div>
+            <div class="footer-credit">
+                <p><small>© 2026 Bouchon Chan-Fat. Site réalisé par <strong><a href="https://lynopi.re">Lynopi</a></strong></small></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tabs interactivity
+        const tabs = document.querySelectorAll('.carte-tab');
+        const tabPanels = document.querySelectorAll('.carte-items');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetTab = tab.getAttribute('data-tab');
+
+                // Remove active class from all tabs and panels
+                tabs.forEach(t => {
+                    t.classList.remove('active');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                tabPanels.forEach(panel => panel.classList.remove('active'));
+
+                // Add active class to clicked tab and corresponding panel
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById(targetTab).classList.add('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
